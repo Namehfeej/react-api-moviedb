@@ -1,0 +1,15 @@
+
+.navbar__container ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    text-align: right;
+    gap: 2rem;
+    margin-right: 20px;
+}
+
+.navbar__container ul li {
+    list-style: none;
+    font-size: 0.7rem;
+}
+

@@ -1,0 +1,28 @@
+.card__container {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    border: solid;
+    border-color: whitesmoke;
+    border-radius: 4px;
+    margin-top: 20px;
+    width: 200px;
+    text-wrap: wrap;
+}
+
+.card__container img {
+    border-radius: 4px;
+    width: 200px;
+}
+
+h3 {
+    font-size: 1rem;
+    text-wrap: wrap;
+    text-align: center;
+}
+
+.card__container p {
+    font-size: 0.8rem;
+}
